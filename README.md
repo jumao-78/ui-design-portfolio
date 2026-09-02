@@ -3,6 +3,16 @@
 > 15 页 UI 设计作品展示（由 PowerPoint 演示文稿逐页导出为高清图片，1600×900）。
 > 包含界面设计、视觉稿与方案展示。
 
+## 🎬 UI 交互演示
+
+<video src="videos/ui_demo.mp4" controls width="720" poster="pages/01.png"></video>
+
+> 📱 录屏展示（无声）：点击上方视频播放，或看下面的自动循环动图预览。
+
+![UI 交互演示](videos/ui_demo_preview.gif)
+
+📥 [下载 MP4 原片](videos/ui_demo.mp4) · 时长约 1 分 30 秒
+
 ## 作品预览
 
 <details open>
