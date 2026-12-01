@@ -1,6 +1,6 @@
 # 🎨 UI 设计作品集
 
-> 5 页 UI 设计作品展示（由 PowerPoint 演示文稿逐页导出为高清图片，1600×900）。
+> 4 页 UI 设计作品展示（由 PowerPoint 演示文稿逐页导出为高清图片，1600×900）。
 > 包含界面设计、视觉稿与方案展示。
 
 ## 🎬 UI 交互演示
@@ -16,12 +16,12 @@
 ## 作品预览
 
 <details open>
-<summary>📄 点击展开 5 页作品</summary>
+<summary>📄 点击展开 4 页作品</summary>
 
 | | | |
 |---|---|---|
 | ![04](pages/04.png) | ![06](pages/06.png) | ![09](pages/09.png) |
-| ![12](pages/12.png) | ![13](pages/13.png) | |
+| ![12](pages/12.png) | | |
 
 </details>
 
